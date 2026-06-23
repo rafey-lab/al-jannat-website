@@ -1,0 +1,6 @@
+{
+  "name": "Jewelry Shop",
+  "description": "A luxury, premium high-end jewelry store showroom with responsive collection browsing, a customizer tool, and interactive cart.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
