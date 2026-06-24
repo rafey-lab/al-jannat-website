@@ -70,7 +70,7 @@ const JEWELRY_CATALOG: Product[] = [
     price: 2895,
     compareAtPrice: 3500,
     description: "Breathtaking emerald-cut diamonds seamlessly woven in an endless loop of fire, displaying exceptional clarity and elegance.",
-    primaryImage: "https://images.unsplash.com/photo-1598560917409-5b4860b7ba4a?auto=format&fit=crop&w=800&q=80",
+    primaryImage: "https://images.unsplash.com/photo-1598560917505-59a3ad559071?auto=format&fit=crop&w=800&q=80",
     secondaryImage: "https://images.unsplash.com/photo-1603561591411-0e713b11c4c8?auto=format&fit=crop&w=800&q=80",
     badge: "New In",
     defaultMetal: "Platinum",
