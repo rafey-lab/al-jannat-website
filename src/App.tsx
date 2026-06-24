@@ -1,4 +1,5 @@
 import { useState, useMemo, useEffect, FormEvent } from "react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { RevealOnScroll } from "./components/RevealOnScroll";
 import { RingSizerModal } from "./components/RingSizerModal";
 import { PrintableRingSizer } from "./components/PrintableRingSizer";
@@ -1238,6 +1239,7 @@ export default function App() {
       </div>
       {/* CSS-driven printable layout */}
       <PrintableRingSizer />
+      <SpeedInsights />
     </>
   );
 }
